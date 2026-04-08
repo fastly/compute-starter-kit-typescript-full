@@ -2,11 +2,12 @@
   "compilerOptions": {
     "strict": true,
     "module": "ES2022",
+    "lib": [ "ES2022" ],
     "target": "ES2022",
     "moduleResolution": "bundler",
     "customConditions": [ "fastly" ],
+    "types": [ "@fastly/js-compute" ],
     "esModuleInterop": true,
-    "lib": [ "ES2022" ],
     "rootDir": "src",
     "outDir": "build"
   },
